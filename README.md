@@ -4,7 +4,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
-    <img alt="Amr Mohamed — .NET Full-Stack Developer. ASP.NET Core, Angular, SQL. Cairo, Egypt." src="assets/header-dark.svg" width="100%">
+    <img alt="Amr Ma3owad — .NET Full-Stack Developer. ASP.NET Core, Angular, SQL. Cairo, Egypt." src="assets/header-dark.svg" width="100%">
   </picture>
 </a>
 
