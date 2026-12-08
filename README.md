@@ -34,6 +34,15 @@ I'm a full-stack developer who likes turning messy, manual work into clean softw
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/AmrMa3owad/Mallify">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/card-mallify-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="assets/card-mallify-light.svg">
+          <img alt="Mallify — full-stack e-commerce store on ASP.NET Core 10 and Angular 21" src="assets/card-mallify-dark.svg" width="100%">
+        </picture>
+      </a>
+    </td>
+    <td width="50%" valign="top">
       <a href="https://github.com/AmrMa3owad/Orion">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="assets/card-orion-dark.svg">
@@ -42,6 +51,8 @@ I'm a full-stack developer who likes turning messy, manual work into clean softw
         </picture>
       </a>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/AmrMa3owad/Internal-System">
         <picture>
@@ -51,8 +62,6 @@ I'm a full-stack developer who likes turning messy, manual work into clean softw
         </picture>
       </a>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/AmrMa3owad/Mohamy-Plus">
         <picture>
@@ -62,17 +71,10 @@ I'm a full-stack developer who likes turning messy, manual work into clean softw
         </picture>
       </a>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/AmrMa3owad/UNS">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-uns-dark.svg">
-          <source media="(prefers-color-scheme: light)" srcset="assets/card-uns-light.svg">
-          <img alt="UNS — live corporate product website at uns-eg.com" src="assets/card-uns-dark.svg" width="100%">
-        </picture>
-      </a>
-    </td>
   </tr>
 </table>
+
+<p>Also: <a href="https://github.com/AmrMa3owad/UNS"><b>UNS</b></a>, a 14-page product website for an Egyptian company, live at <a href="https://uns-eg.com">uns-eg.com</a>.</p>
 
 <br>
 
@@ -83,7 +85,7 @@ I'm a full-stack developer who likes turning messy, manual work into clean softw
 </picture>
 
 <p align="center">
-  <img alt="C#, .NET, Angular, TypeScript, JavaScript, HTML, CSS, Bootstrap, PostgreSQL, MySQL, Docker, Git, Node.js, Azure, Cloudflare" src="https://skillicons.dev/icons?i=cs,dotnet,angular,ts,js,html,css,bootstrap,postgres,mysql,docker,git,nodejs,azure,cloudflare&perline=15">
+  <img alt="C#, .NET, Angular, TypeScript, JavaScript, HTML, CSS, Bootstrap, PostgreSQL, SQLite, Docker, Git, GitHub Actions, Node.js, Azure, Cloudflare" src="https://skillicons.dev/icons?i=cs,dotnet,angular,ts,js,html,css,bootstrap,postgres,sqlite,docker,git,githubactions,nodejs,azure,cloudflare&perline=16">
 </p>
 
 <picture>
