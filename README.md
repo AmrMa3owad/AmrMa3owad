@@ -15,9 +15,9 @@ I'm open to full-stack .NET, backend and automation roles: on-site or hybrid in 
 
 ### Tech
 
-**Backend:** C#, ASP.NET Core (Web API, MVC, Razor Pages), Entity Framework Core, REST APIs, Node.js
-**Frontend:** Angular, TypeScript, JavaScript, HTML, CSS, Bootstrap
-**Data:** PostgreSQL, MySQL, SQL
+**Backend:** C#, ASP.NET Core (Web API, MVC, Razor Pages), Entity Framework Core, REST APIs, Node.js  
+**Frontend:** Angular, TypeScript, JavaScript, HTML, CSS, Bootstrap  
+**Data:** PostgreSQL, MySQL, SQL  
 **Tools:** Git, Docker, Azure DevOps, Google Apps Script
 
 ### Contact
