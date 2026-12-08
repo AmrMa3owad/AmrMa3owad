@@ -9,7 +9,7 @@
 </a>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/amr-mohamed-78b658291"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/amrma3owad"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
   <a href="mailto:Amr.M.Maowad@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Amr.M.Maowad%40gmail.com-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white"></a>
   <img alt="Location" src="https://img.shields.io/badge/Cairo-Egypt-22D3EE?style=for-the-badge&logo=googlemaps&logoColor=white">
   <img alt="Open to work" src="https://img.shields.io/badge/Open_to_work-Jan_2027-34D399?style=for-the-badge">
@@ -100,7 +100,7 @@ I'm a full-stack developer who likes turning messy, manual work into clean softw
   <img alt="Get in touch" src="assets/sec-contact-dark.svg" width="100%">
 </picture>
 
-I'm available for full-time roles from **January 2027**. The fastest way to reach me is [LinkedIn](https://www.linkedin.com/in/amr-mohamed-78b658291) or [email](mailto:Amr.M.Maowad@gmail.com).
+I'm available for full-time roles from **January 2027**. The fastest way to reach me is [LinkedIn](https://www.linkedin.com/in/amrma3owad) or [email](mailto:Amr.M.Maowad@gmail.com).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
