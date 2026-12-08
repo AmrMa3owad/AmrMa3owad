@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Amr Mohamed — .NET Full-Stack Developer">
+<title>Amr Mohamed — .NET Full-Stack Developer</title>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B0E1A"/><stop offset="1" stop-color="#121733"/></linearGradient>
+  <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8B5CF6"/><stop offset=".55" stop-color="#22D3EE"/><stop offset="1" stop-color="#F472B6"/></linearGradient>
+  <radialGradient id="g1" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#8B5CF6" stop-opacity="0.55"/><stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/></radialGradient>
+  <radialGradient id="g2" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#22D3EE" stop-opacity="0.55"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#1B2147" stroke-width="1"/></pattern>
+  <clipPath id="frame"><rect width="1200" height="360" rx="22"/></clipPath>
+</defs>
+<style>
+  text{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Inter, Arial, sans-serif}
+  .hi{font-size:20px;fill:#A7AFD6;font-family:'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace}
+  .name{font-size:64px;font-weight:800;letter-spacing:-1.5px;fill:url(#acc)}
+  .role{font-size:24px;font-weight:600;fill:#EEF1FF}
+  .rot{font-size:20px;fill:#A7AFD6;opacity:0}
+  .code{font-family:'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;font-size:17px;fill:#A7AFD6}
+  .c-kw{fill:#C084FC} .c-ty{fill:#22D3EE} .c-st{fill:#FBBF24} .c-pr{fill:#93C5FD} .c-bo{fill:#34D399;font-weight:700} .c-tx{fill:#A7AFD6}
+  .ln{opacity:0;animation:ln .5s ease-out forwards}
+  @keyframes ln{from{opacity:0;transform:translateX(-6px)}to{opacity:1;transform:translateX(0)}}
+  .blob1{animation:float 9s ease-in-out infinite} .blob2{animation:float 11s ease-in-out infinite reverse}
+  @keyframes float{0%,100%{transform:translate(0,0)}50%{transform:translate(24px,-14px)}}
+  .caret{animation:blink 1.1s steps(1) infinite} @keyframes blink{50%{opacity:0}}
+  .bar{animation:bar 6s ease-in-out infinite} @keyframes bar{0%,100%{opacity:.85}50%{opacity:1}}
+</style>
+<g clip-path="url(#frame)">
+  <rect width="1200" height="360" fill="url(#bg)"/>
+  <rect width="1200" height="360" fill="url(#grid)" opacity=".7"/>
+  <ellipse class="blob1" cx="1010" cy="70" rx="300" ry="220" fill="url(#g1)"/>
+  <ellipse class="blob2" cx="180" cy="330" rx="320" ry="200" fill="url(#g2)"/>
+  <rect class="bar" x="0" y="0" width="1200" height="5" fill="url(#acc)"/>
+</g>
+<rect x=".5" y=".5" width="1199" height="359" rx="22" fill="none" stroke="#2A3160"/>
+
+<text class="hi" x="64" y="82">~/AmrMa3owad $ whoami<tspan class="caret" fill="#22D3EE"> █</tspan></text>
+<text class="name" x="60" y="156">Amr Mohamed</text>
+<text class="role" x="64" y="202">.NET Full-Stack Developer</text>
+<rect x="64" y="222" width="54" height="3" rx="1.5" fill="url(#acc)"/>
+<text class="rot r0" x="64" y="252">Building web apps with ASP.NET Core &amp; Angular</text><style>.r0{animation:r0 12.8s infinite}@keyframes r0{0%,0.00%{opacity:0;transform:translateY(8px)}2.50%,22.00%{opacity:1;transform:translateY(0)}24.50%,100%{opacity:0;transform:translateY(-8px)}}</style><text class="rot r1" x="64" y="252">Designing clean, layered .NET backends</text><style>.r1{animation:r1 12.8s infinite}@keyframes r1{0%,25.00%{opacity:0;transform:translateY(8px)}27.50%,47.00%{opacity:1;transform:translateY(0)}49.50%,100%{opacity:0;transform:translateY(-8px)}}</style><text class="rot r2" x="64" y="252">Automating real business workflows</text><style>.r2{animation:r2 12.8s infinite}@keyframes r2{0%,50.00%{opacity:0;transform:translateY(8px)}52.50%,72.00%{opacity:1;transform:translateY(0)}74.50%,100%{opacity:0;transform:translateY(-8px)}}</style><text class="rot r3" x="64" y="252">Open to full-stack .NET roles · Cairo &amp; remote</text><style>.r3{animation:r3 12.8s infinite}@keyframes r3{0%,75.00%{opacity:0;transform:translateY(8px)}77.50%,97.00%{opacity:1;transform:translateY(0)}99.50%,100%{opacity:0;transform:translateY(-8px)}}</style>
+<g transform="translate(64 300)">
+  <circle cx="6" cy="-6" r="5" fill="#34D399"><animate attributeName="opacity" values="1;.35;1" dur="2s" repeatCount="indefinite"/></circle>
+  <text x="20" y="0" font-size="16" fill="#6E77A6">Available from January 2027 · Cairo, Egypt</text>
+</g>
+
+<g transform="translate(706 60)">
+  <rect width="430" height="244" rx="16" fill="#141A33" stroke="#2A3160"/>
+  <path d="M0 16a16 16 0 0 1 16-16h398a16 16 0 0 1 16 16v22H0z" fill="#1A2142"/>
+  <circle cx="22" cy="19" r="6" fill="#FF5F57"/><circle cx="42" cy="19" r="6" fill="#FEBC2E"/><circle cx="62" cy="19" r="6" fill="#28C840"/>
+  <text x="215" y="24" text-anchor="middle" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#6E77A6">Amr.cs</text>
+  <g transform="translate(22 72)"><text xml:space="preserve" class="code ln" style="animation-delay:0.35s" x="0" y="0"><tspan class="c-kw">public class </tspan><tspan class="c-ty">Amr</tspan><tspan class="c-tx"> : </tspan><tspan class="c-ty">Developer</tspan><tspan class="c-tx"> {</tspan></text><text xml:space="preserve" class="code ln" style="animation-delay:0.53s" x="0" y="27"><tspan class="c-tx">  </tspan><tspan class="c-pr">Role</tspan><tspan class="c-tx">  = </tspan><tspan class="c-st">".NET Full-Stack"</tspan><tspan class="c-tx">;</tspan></text><text xml:space="preserve" class="code ln" style="animation-delay:0.71s" x="0" y="54"><tspan class="c-tx">  </tspan><tspan class="c-pr">Stack</tspan><tspan class="c-tx"> = [</tspan><tspan class="c-st">"C#"</tspan><tspan class="c-tx">, </tspan><tspan class="c-st">"Angular"</tspan><tspan class="c-tx">, </tspan><tspan class="c-st">"SQL"</tspan><tspan class="c-tx">];</tspan></text><text xml:space="preserve" class="code ln" style="animation-delay:0.89s" x="0" y="81"><tspan class="c-tx">  </tspan><tspan class="c-pr">Based</tspan><tspan class="c-tx"> = </tspan><tspan class="c-st">"Cairo, EG"</tspan><tspan class="c-tx">;</tspan></text><text xml:space="preserve" class="code ln" style="animation-delay:1.07s" x="0" y="108"><tspan class="c-tx">  </tspan><tspan class="c-pr">Speaks</tspan><tspan class="c-tx"> = </tspan><tspan class="c-st">"AR · EN"</tspan><tspan class="c-tx">;</tspan></text><text xml:space="preserve" class="code ln" style="animation-delay:1.25s" x="0" y="135"><tspan class="c-tx">  </tspan><tspan class="c-pr">OpenToWork</tspan><tspan class="c-tx"> = </tspan><tspan class="c-bo">true</tspan><tspan class="c-tx">;</tspan></text><text xml:space="preserve" class="code ln" style="animation-delay:1.43s" x="0" y="162"><tspan class="c-tx">}</tspan></text></g>
+</g>
+</svg>

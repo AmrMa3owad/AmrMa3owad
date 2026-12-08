@@ -1,25 +1,109 @@
-## Hi, I'm Amr Mohamed
+<!-- Profile README for github.com/AmrMa3owad. Images live in /assets and follow the viewer's light or dark theme. -->
 
-**.NET full-stack developer** in Cairo, Egypt. I build web applications with C#, ASP.NET Core, Angular and SQL, and I automate business workflows with Google Apps Script.
+<a href="https://github.com/AmrMa3owad">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
+    <img alt="Amr Mohamed — .NET Full-Stack Developer. ASP.NET Core, Angular, SQL. Cairo, Egypt." src="assets/header-dark.svg" width="100%">
+  </picture>
+</a>
 
-I'm open to full-stack .NET, backend and automation roles: on-site or hybrid in Cairo, or remote.
+<p align="center">
+  <a href="https://www.linkedin.com/in/amr-mohamed-78b658291"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="mailto:Amr.M.Maowad@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Amr.M.Maowad%40gmail.com-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white"></a>
+  <img alt="Location" src="https://img.shields.io/badge/Cairo-Egypt-22D3EE?style=for-the-badge&logo=googlemaps&logoColor=white">
+  <img alt="Open to work" src="https://img.shields.io/badge/Open_to_work-Jan_2027-34D399?style=for-the-badge">
+</p>
 
-### Featured projects
+<br>
 
-| Project | What it is | Stack |
-|---|---|---|
-| [Orion](https://github.com/AmrMa3owad/Orion) | Marketplace where orphaned youth sell handmade products, find freelance work and receive donations. Graduation project, graded Excellent. | ASP.NET Core 8, EF Core, Identity, PostgreSQL |
-| [Mohamy Plus CRM](https://github.com/AmrMa3owad/Internal-System) | Internal legal CRM: leads, cases, documents, finances, audit log, backups, and WhatsApp/Instagram intake | Google Apps Script, JavaScript, Cloudflare Workers |
-| [Mohamy Plus website](https://github.com/AmrMa3owad/Mohamy-Plus) | Bilingual English/Arabic law-firm website with dark and light themes; its forms send leads to the CRM | HTML, CSS, JavaScript, Node.js build |
-| [UNS](https://github.com/AmrMa3owad/UNS) | Corporate product website, live at [uns-eg.com](https://uns-eg.com) | HTML, CSS, JavaScript, Bootstrap |
+I'm a full-stack developer who likes turning messy, manual work into clean software. I build web apps on **C#, ASP.NET Core, Angular and SQL**. I also build business tools with **Google Apps Script**, including one my support team uses every day.
 
-### Tech
+- 🔭 Looking for a **full-stack .NET, backend or automation role**, on-site or hybrid in Cairo, or remote
+- 🏗️ Interested in clean, layered backends, role-based security, and tools people actually use every day
+- 🗣️ Arabic (native) · English (fluent)
 
-**Backend:** C#, ASP.NET Core (Web API, MVC, Razor Pages), Entity Framework Core, REST APIs, Node.js  
-**Frontend:** Angular, TypeScript, JavaScript, HTML, CSS, Bootstrap  
-**Data:** PostgreSQL, MySQL, SQL  
-**Tools:** Git, Docker, Azure DevOps, Google Apps Script
+<br>
 
-### Contact
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/sec-featured-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/sec-featured-light.svg">
+  <img alt="Featured projects" src="assets/sec-featured-dark.svg" width="100%">
+</picture>
 
-[LinkedIn](https://www.linkedin.com/in/amr-mohamed-78b658291) · [Amr.M.Maowad@gmail.com](mailto:Amr.M.Maowad@gmail.com)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/AmrMa3owad/Orion">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/card-orion-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="assets/card-orion-light.svg">
+          <img alt="Orion — ASP.NET Core 8 marketplace for orphaned youth" src="assets/card-orion-dark.svg" width="100%">
+        </picture>
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/AmrMa3owad/Internal-System">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/card-crm-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="assets/card-crm-light.svg">
+          <img alt="Mohamy Plus CRM — internal legal CRM on Google Apps Script" src="assets/card-crm-dark.svg" width="100%">
+        </picture>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/AmrMa3owad/Mohamy-Plus">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/card-site-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="assets/card-site-light.svg">
+          <img alt="Mohamy Plus Website — bilingual English and Arabic law-firm site" src="assets/card-site-dark.svg" width="100%">
+        </picture>
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/AmrMa3owad/UNS">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/card-uns-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="assets/card-uns-light.svg">
+          <img alt="UNS — live corporate product website at uns-eg.com" src="assets/card-uns-dark.svg" width="100%">
+        </picture>
+      </a>
+    </td>
+  </tr>
+</table>
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/sec-stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/sec-stack-light.svg">
+  <img alt="Tech stack" src="assets/sec-stack-dark.svg" width="100%">
+</picture>
+
+<p align="center">
+  <img alt="C#, .NET, Angular, TypeScript, JavaScript, HTML, CSS, Bootstrap, PostgreSQL, MySQL, Docker, Git, Node.js, Azure, Cloudflare" src="https://skillicons.dev/icons?i=cs,dotnet,angular,ts,js,html,css,bootstrap,postgres,mysql,docker,git,nodejs,azure,cloudflare&perline=15">
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/tech-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/tech-light.svg">
+  <img alt="Backend: C#, ASP.NET Core, Web API, MVC, Razor Pages, EF Core, Identity, Node.js. Frontend: Angular, TypeScript, JavaScript, HTML5, CSS3, Bootstrap. Data: PostgreSQL, MySQL, SQL, Google Sheets. Tools: Git, Docker, Azure DevOps, Cloudflare Workers, Apps Script." src="assets/tech-dark.svg" width="100%">
+</picture>
+
+<br><br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/sec-contact-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/sec-contact-light.svg">
+  <img alt="Get in touch" src="assets/sec-contact-dark.svg" width="100%">
+</picture>
+
+I'm available for full-time roles from **January 2027**. The fastest way to reach me is [LinkedIn](https://www.linkedin.com/in/amr-mohamed-78b658291) or [email](mailto:Amr.M.Maowad@gmail.com).
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg">
+  <img alt="Thanks for stopping by" src="assets/footer-dark.svg" width="100%">
+</picture>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="250" viewBox="0 0 600 250" role="img" aria-label="UNS">
+<title>UNS</title>
+<defs>
+  <linearGradient id="cb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#F4F5FF"/></linearGradient>
+  <radialGradient id="cg" cx="1" cy="0" r="0.9"><stop offset="0" stop-color="#0891B2" stop-opacity=".22"/><stop offset="1" stop-color="#0891B2" stop-opacity="0"/></radialGradient>
+  <clipPath id="cc"><rect width="600" height="250" rx="18"/></clipPath>
+</defs>
+<style>text{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Inter, Arial, sans-serif} .sh{animation:sh 5s ease-in-out infinite} @keyframes sh{0%,100%{opacity:.7}50%{opacity:1}}</style>
+<g clip-path="url(#cc)">
+  <rect width="600" height="250" fill="url(#cb)"/>
+  <rect class="sh" width="600" height="250" fill="url(#cg)"/>
+  <rect width="5" height="250" fill="#0891B2"/>
+</g>
+<rect x=".5" y=".5" width="599" height="249" rx="18" fill="none" stroke="#DADDF5"/>
+<g transform="translate(28 26)" color="#0891B2">
+  <rect width="44" height="44" rx="12" fill="#0891B2" fill-opacity=".13"/>
+  <g transform="translate(10 10)"><path d="M12 2v5 M12 17v5 M2 12h5 M17 12h5 M5 5l3.5 3.5 M15.5 15.5 19 19 M19 5l-3.5 3.5 M8.5 15.5 5 19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></g>
+</g>
+<text x="86" y="44" font-size="12" font-weight="700" letter-spacing="1.4" fill="#0891B2">LIVE · UNS-EG.COM</text>
+<text x="86" y="70" font-size="24" font-weight="800" fill="#141832">UNS</text>
+<text x="572" y="44" text-anchor="end" font-size="14" font-weight="600" fill="#7C83AD">View repo →</text>
+<text x="28" y="118" font-size="15.5" fill="#4A5180">Responsive 14-page product website for</text><text x="28" y="142" font-size="15.5" fill="#4A5180">Unified Natural Sterilization, a company in Egypt.</text><text x="28" y="166" font-size="15.5" fill="#4A5180">Product catalogue, partner pages and on-page SEO.</text>
+<g transform="translate(28 192)"><rect width="62" height="28" rx="14" fill="#0891B2" fill-opacity=".12" stroke="#0891B2" stroke-opacity=".35"/><text x="31.0" y="18.5" text-anchor="middle" font-size="13" font-weight="600" fill="#0891B2">HTML5</text></g><g transform="translate(98 192)"><rect width="54" height="28" rx="14" fill="#0891B2" fill-opacity=".12" stroke="#0891B2" stroke-opacity=".35"/><text x="27.0" y="18.5" text-anchor="middle" font-size="13" font-weight="600" fill="#0891B2">CSS3</text></g><g transform="translate(160 192)"><rect width="100" height="28" rx="14" fill="#0891B2" fill-opacity=".12" stroke="#0891B2" stroke-opacity=".35"/><text x="50.0" y="18.5" text-anchor="middle" font-size="13" font-weight="600" fill="#0891B2">JavaScript</text></g><g transform="translate(268 192)"><rect width="92" height="28" rx="14" fill="#0891B2" fill-opacity=".12" stroke="#0891B2" stroke-opacity=".35"/><text x="46.0" y="18.5" text-anchor="middle" font-size="13" font-weight="600" fill="#0891B2">Bootstrap</text></g>
+</svg>

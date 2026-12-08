@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="70" viewBox="0 0 1200 70" role="img" aria-label="Tech stack">
+<title>Tech stack</title>
+<defs><linearGradient id="sa" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6D3BEB"/><stop offset="1" stop-color="#0891B2"/></linearGradient>
+<linearGradient id="sl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#DADDF5"/><stop offset="1" stop-color="#DADDF5" stop-opacity="0"/></linearGradient></defs>
+<style>text{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Inter, Arial, sans-serif}</style>
+<text x="2" y="30" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15" fill="url(#sa)">// what I work with</text>
+<text x="2" y="60" font-size="26" font-weight="800" fill="#141832">Tech stack</text>
+<rect x="168" y="51" width="1030" height="1.5" fill="url(#sl)"/>
+</svg>
