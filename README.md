@@ -75,7 +75,7 @@ I'm a full-stack developer who likes turning messy, manual work into clean softw
   </tr>
 </table>
 
-<p>Also: <a href="https://github.com/AmrMa3owad/UNS"><b>UNS</b></a>, a 14-page product website for an Egyptian company, live at <a href="https://uns-eg.com">uns-eg.com</a>.</p>
+<p>Also: <a href="https://github.com/AmrMa3owad/UNS"><b>UNS</b></a>, the live website of an Egyptian infection-control manufacturer at <a href="https://uns-eg.com">uns-eg.com</a>. A data-driven site in plain JavaScript: 22 products rendered from one catalog file, English and Arabic with right-to-left layout, light and dark themes, Ctrl+K search and an interactive canvas hero.</p>
 
 <br>
 
